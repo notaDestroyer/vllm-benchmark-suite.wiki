@@ -15,18 +15,9 @@
   **server_info:**
     **model_name:** openai/gpt-oss-20b
     **max_model_len:** 131072
-    **backend:** None
     **version:** 0.11.0
     **quantization:** FP16/BF16
-    **tensor_parallel:** None
-    **pipeline_parallel:** None
-    **max_num_seqs:** None
-    **gpu_memory_utilization:** None
-    **kv_cache_usage:** None
-    **prefix_caching:** None
-    **additional_info:**
-      **root:** openai/gpt-oss-20b
-      **running_requests:** 0
+
   **configuration:**
     **context_lengths:**
       1. 1000
