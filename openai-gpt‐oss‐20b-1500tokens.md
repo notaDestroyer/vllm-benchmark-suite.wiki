@@ -1,3 +1,8 @@
+
+<img width="6907" height="7068" alt="benchmark_openai_gpt-oss-20b_20251017_211302_1000-2000tokens" src="https://github.com/user-attachments/assets/2f405702-236f-41a6-933a-5d8331332202" />
+
+
+
 # benchmark_openai_gpt-oss-20b_20251017_211301_1000-2000tokens
 
 **metadata:**
